@@ -1,14 +1,14 @@
 {
   "web": "Conflicto Global",
   "version": "1.3",
-  "generado": "2026-11-30T05:46:59-03:00",
+  "generado": "2026-12-01T05:47:44-03:00",
   "indicadores": [
     {
       "id": "conflictos-monitoreados",
       "nombre": "Conflictos monitoreados",
       "valor": 16,
       "unidad": "conflictos",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -34,6 +34,10 @@
         {
           "fecha": "2026-11-30",
           "valor": 16
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 16
         }
       ]
     },
@@ -42,7 +46,7 @@
       "nombre": "Conflictos activos (nivel 4 o 5 de 5)",
       "valor": 11,
       "unidad": "conflictos",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -68,6 +72,10 @@
         {
           "fecha": "2026-11-30",
           "valor": 11
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 11
         }
       ]
     },
@@ -76,7 +84,7 @@
       "nombre": "Conflictos en nivel máximo (5 de 5)",
       "valor": 2,
       "unidad": "conflictos",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -102,6 +110,10 @@
         {
           "fecha": "2026-11-30",
           "valor": 2
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 2
         }
       ]
     },
@@ -110,7 +122,7 @@
       "nombre": "Nivel de riesgo más alto · Medio Oriente (1 a 5)",
       "valor": 5,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -133,6 +145,10 @@
         },
         {
           "fecha": "2026-11-30",
+          "valor": 5
+        },
+        {
+          "fecha": "2026-12-01",
           "valor": 5
         }
       ],
@@ -148,7 +164,7 @@
       "nombre": "Conflictos monitoreados · Medio Oriente",
       "valor": 1,
       "unidad": "conflictos",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -173,6 +189,10 @@
         },
         {
           "fecha": "2026-11-30",
+          "valor": 1
+        },
+        {
+          "fecha": "2026-12-01",
           "valor": 1
         }
       ],
@@ -188,7 +208,7 @@
       "nombre": "Nivel de riesgo más alto · Europa (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -211,6 +231,10 @@
         },
         {
           "fecha": "2026-11-30",
+          "valor": 4
+        },
+        {
+          "fecha": "2026-12-01",
           "valor": 4
         }
       ],
@@ -226,7 +250,7 @@
       "nombre": "Conflictos monitoreados · Europa",
       "valor": 1,
       "unidad": "conflictos",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -251,6 +275,10 @@
         },
         {
           "fecha": "2026-11-30",
+          "valor": 1
+        },
+        {
+          "fecha": "2026-12-01",
           "valor": 1
         }
       ],
@@ -266,7 +294,7 @@
       "nombre": "Nivel de riesgo más alto · Asia (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -289,6 +317,10 @@
         },
         {
           "fecha": "2026-11-30",
+          "valor": 4
+        },
+        {
+          "fecha": "2026-12-01",
           "valor": 4
         }
       ],
@@ -304,7 +336,7 @@
       "nombre": "Conflictos monitoreados · Asia",
       "valor": 5,
       "unidad": "conflictos",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -329,6 +361,10 @@
         },
         {
           "fecha": "2026-11-30",
+          "valor": 5
+        },
+        {
+          "fecha": "2026-12-01",
           "valor": 5
         }
       ],
@@ -344,7 +380,7 @@
       "nombre": "Nivel de riesgo más alto · América (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -368,6 +404,10 @@
         {
           "fecha": "2026-11-30",
           "valor": 4
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 4
         }
       ],
       "grupo": {
@@ -382,7 +422,7 @@
       "nombre": "Conflictos monitoreados · América",
       "valor": 5,
       "unidad": "conflictos",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -408,6 +448,10 @@
         {
           "fecha": "2026-11-30",
           "valor": 5
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 5
         }
       ],
       "grupo": {
@@ -422,7 +466,7 @@
       "nombre": "Nivel de riesgo más alto · África (1 a 5)",
       "valor": 5,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -446,6 +490,10 @@
         {
           "fecha": "2026-11-30",
           "valor": 5
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 5
         }
       ],
       "grupo": {
@@ -460,7 +508,7 @@
       "nombre": "Conflictos monitoreados · África",
       "valor": 4,
       "unidad": "conflictos",
-      "fecha_dato": "2026-11-30",
+      "fecha_dato": "2026-12-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -485,6 +533,10 @@
         },
         {
           "fecha": "2026-11-30",
+          "valor": 4
+        },
+        {
+          "fecha": "2026-12-01",
           "valor": 4
         }
       ],
@@ -1674,30 +1726,6 @@
         "Importa insumos"
       ],
       "url": "https://keia.org/analysis/arms-sales-to-russia-and-trade-with-china-drive-north-koreas-economic-recovery/"
-    },
-    {
-      "id": "2026-09-01-india-pakistan-aguas-del-indo-tratado-en-suspenso",
-      "fecha_dato": "2026-09-01",
-      "titulo": "India – Pakistán: Aguas del Indo: tratado en suspenso",
-      "resumen": "India – Pakistán, riesgo nivel 3 de 5 (Latente · riesgo nuclear). Aguas del Indo: tratado en suspenso: Fallo a favor de Pakistán. La Corte Permanente de Arbitraje resolvió que el Tratado de Aguas del Indo sigue vigente, pero India rechazó el fallo y lo mantiene suspendido desde abril de 2025.",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "India, Pakistán"
-      },
-      "rubros": [
-        "Agro"
-      ],
-      "subrubros": [
-        "riego"
-      ],
-      "exposicion": [
-        "Exporta"
-      ],
-      "url": "https://www.aljazeera.com/news/2026/9/1/pakistan-wins-indus-waters-battle-at-the-hague-but-india-threat-remains"
     }
   ],
   "agenda": [],
