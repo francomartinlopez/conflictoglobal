@@ -1,14 +1,14 @@
 {
   "web": "Conflicto Global",
   "version": "1.3",
-  "generado": "2026-12-06T05:45:48-03:00",
+  "generado": "2026-12-07T05:48:46-03:00",
   "indicadores": [
     {
       "id": "conflictos-monitoreados",
       "nombre": "Conflictos monitoreados",
       "valor": 16,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -36,7 +36,7 @@
           "valor": 16
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 16
         }
       ]
@@ -46,7 +46,7 @@
       "nombre": "Conflictos activos (nivel 4 o 5 de 5)",
       "valor": 11,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -74,7 +74,7 @@
           "valor": 11
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 11
         }
       ]
@@ -84,7 +84,7 @@
       "nombre": "Conflictos en nivel máximo (5 de 5)",
       "valor": 2,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -112,7 +112,7 @@
           "valor": 2
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 2
         }
       ]
@@ -122,7 +122,7 @@
       "nombre": "Nivel de riesgo más alto · Medio Oriente (1 a 5)",
       "valor": 5,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -148,7 +148,7 @@
           "valor": 5
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 5
         }
       ],
@@ -164,7 +164,7 @@
       "nombre": "Conflictos monitoreados · Medio Oriente",
       "valor": 1,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -192,7 +192,7 @@
           "valor": 1
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 1
         }
       ],
@@ -208,7 +208,7 @@
       "nombre": "Nivel de riesgo más alto · Europa (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -234,7 +234,7 @@
           "valor": 4
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 4
         }
       ],
@@ -250,7 +250,7 @@
       "nombre": "Conflictos monitoreados · Europa",
       "valor": 1,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -278,7 +278,7 @@
           "valor": 1
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 1
         }
       ],
@@ -294,7 +294,7 @@
       "nombre": "Nivel de riesgo más alto · Asia (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -320,7 +320,7 @@
           "valor": 4
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 4
         }
       ],
@@ -336,7 +336,7 @@
       "nombre": "Conflictos monitoreados · Asia",
       "valor": 5,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -364,7 +364,7 @@
           "valor": 5
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 5
         }
       ],
@@ -380,7 +380,7 @@
       "nombre": "Nivel de riesgo más alto · América (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -406,7 +406,7 @@
           "valor": 4
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 4
         }
       ],
@@ -422,7 +422,7 @@
       "nombre": "Conflictos monitoreados · América",
       "valor": 5,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -450,7 +450,7 @@
           "valor": 5
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 5
         }
       ],
@@ -466,7 +466,7 @@
       "nombre": "Nivel de riesgo más alto · África (1 a 5)",
       "valor": 5,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -492,7 +492,7 @@
           "valor": 5
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 5
         }
       ],
@@ -508,7 +508,7 @@
       "nombre": "Conflictos monitoreados · África",
       "valor": 4,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-06",
+      "fecha_dato": "2026-12-07",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -536,7 +536,7 @@
           "valor": 4
         },
         {
-          "fecha": "2026-12-06",
+          "fecha": "2026-12-07",
           "valor": 4
         }
       ],
@@ -550,10 +550,10 @@
   ],
   "novedades": [
     {
-      "id": "2026-11-30-medio-oriente-brent-primera-caida-mensual-desde-junio",
-      "fecha_dato": "2026-11-30",
-      "titulo": "Medio Oriente: Brent: primera caída mensual desde junio",
-      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Brent: primera caída mensual desde junio: Brent ~US$ 91. El 30 de noviembre el Brent cotizaba en torno a US$ 91,3, unos 13% menos que a fin de octubre, cuando había rozado los US$ 118, por la recuperación de las exportaciones del Golfo y el excedente que prevé la AIE;",
+      "id": "2026-12-07-medio-oriente-brent-rebota-tras-dos-bajas-seguidas",
+      "fecha_dato": "2026-12-07",
+      "titulo": "Medio Oriente: Brent: rebota tras dos bajas seguidas",
+      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Brent: rebota tras dos bajas seguidas: Brent ~US$ 93. El 7 de diciembre el Brent subía cerca de 1,7%, a unos US$ 93, después de cerrar el viernes 4 en US$ 91,63.",
       "tipo": "conflicto",
       "eje": "Política internacional",
       "alcance": {
@@ -572,6 +572,202 @@
         "Energía intensiva"
       ],
       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "id": "2026-12-06-pakistan-afganistan-barrick-suspende-la-mina-reko-diq",
+      "fecha_dato": "2026-12-06",
+      "titulo": "Pakistán – Afganistán: Barrick suspende la mina Reko Diq",
+      "resumen": "Pakistán – Afganistán, riesgo nivel 4 de 5 (Guerra fronteriza abierta). Barrick suspende la mina Reko Diq: Operaciones suspendidas. Barrick frenó todas las operaciones en Reko Diq, en Baluchistán, después de un ataque en el que murieron cuatro empleados y cuatro contratistas;",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Pakistán, Afganistán"
+      },
+      "rubros": [
+        "Minería"
+      ],
+      "subrubros": [
+        "cobre",
+        "oro"
+      ],
+      "exposicion": [
+        "Exporta"
+      ],
+      "url": "https://www.news4jax.com/news/world/2026/12/06/canadian-company-suspends-operations-at-pakistan-mining-project-after-militants-kill-8-hostages/"
+    },
+    {
+      "id": "2026-12-04-medio-oriente-gas-europeo-baja-el-precio-no-el-riesgo",
+      "fecha_dato": "2026-12-04",
+      "titulo": "Medio Oriente: Gas europeo: baja el precio, no el riesgo",
+      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Gas europeo: baja el precio, no el riesgo: TTF ~€78,5/MWh. El gas europeo cayó a €78,52/MWh en la mañana del 4 de diciembre, cerca de su mínimo en casi dos meses, por la mayor llegada de GNL.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Irán, Israel, Líbano, Yemen"
+      },
+      "rubros": [
+        "Energía"
+      ],
+      "subrubros": [
+        "gas"
+      ],
+      "exposicion": [
+        "Energía intensiva"
+      ],
+      "url": "https://www.hellenicshippingnews.com/european-gas-slides-to-near-2-month-lows-on-rising-lng-flood/"
+    },
+    {
+      "id": "2026-12-03-medio-oriente-contenedores-el-indice-rebota-7",
+      "fecha_dato": "2026-12-03",
+      "titulo": "Medio Oriente: Contenedores: el índice rebota 7%",
+      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Contenedores: el índice rebota 7%: WCI US$ 4.308/FEU. El índice mundial de Drewry subió 7% en la semana, a US$ 4.308 por contenedor de 40 pies, con alzas de 15% de Shanghái a Róterdam y de 16% a Génova.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Irán, Israel, Líbano, Yemen"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [
+        "fletes y seguros"
+      ],
+      "exposicion": [
+        "Exporta",
+        "Importa insumos"
+      ],
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
+    },
+    {
+      "id": "2026-12-02-rusia-ucrania-la-produccion-rusa-de-nafta-cae-24",
+      "fecha_dato": "2026-12-02",
+      "titulo": "Rusia – Ucrania: La producción rusa de nafta cae 24%",
+      "resumen": "Rusia – Ucrania, riesgo nivel 4 de 5 (Guerra abierta · negociación en curso). La producción rusa de nafta cae 24%: 2,5 Mt en noviembre (3,4 Mt en octubre). Según Reuters, la producción diaria de nafta bajó 24% en noviembre y quedó cerca de 20% por debajo de la demanda interna.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Rusia, Ucrania"
+      },
+      "rubros": [
+        "Energía"
+      ],
+      "subrubros": [
+        "petróleo"
+      ],
+      "exposicion": [
+        "Energía intensiva"
+      ],
+      "url": "https://meduza.io/en/news/2026/12/02/russia-s-gasoline-output-fell-by-a-quarter-in-november-as-ukrainian-drone-attacks-bring-back-fuel-shortages-reuters-reports"
+    },
+    {
+      "id": "2026-12-01-venezuela-exportaciones-en-su-minimo-de-nueve-meses",
+      "fecha_dato": "2026-12-01",
+      "titulo": "Venezuela: Exportaciones en su mínimo de nueve meses",
+      "resumen": "Venezuela, riesgo nivel 2 de 5 (Post-intervención · transición tutelada). Exportaciones en su mínimo de nueve meses: 969.000 b/d (−10%). En noviembre cayeron por tercer mes seguido, aunque quedaron 2% por encima de un año antes.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Venezuela"
+      },
+      "rubros": [
+        "Energía"
+      ],
+      "subrubros": [
+        "petróleo"
+      ],
+      "exposicion": [
+        "Energía intensiva"
+      ],
+      "url": "https://boereport.com/2026/12/01/venezuelas-oil-exports-down-in-november-to-9-month-low-shipping-data-says/"
+    },
+    {
+      "id": "2026-12-01-venezuela-fletes-caros-y-margenes-chicos-frenan-a-los-traders",
+      "fecha_dato": "2026-12-01",
+      "titulo": "Venezuela: Fletes caros y márgenes chicos frenan a los traders",
+      "resumen": "Venezuela, riesgo nivel 2 de 5 (Post-intervención · transición tutelada). Fletes caros y márgenes chicos frenan a los traders: 309.000 b/d (−39%). Las casas comerciales, como Vitol y Trafigura, exportaron 309.000 b/d en noviembre, contra 506.000 en octubre, por los fletes altos, los precios volátiles y los márgenes estrechos.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Venezuela"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [
+        "fletes y seguros"
+      ],
+      "exposicion": [
+        "Exporta",
+        "Importa insumos"
+      ],
+      "url": "https://boereport.com/2026/12/01/venezuelas-oil-exports-down-in-november-to-9-month-low-shipping-data-says/"
+    },
+    {
+      "id": "2026-11-30-medio-oriente-suez-duplica-sus-ingresos-en-un-ano",
+      "fecha_dato": "2026-11-30",
+      "titulo": "Medio Oriente: Suez duplica sus ingresos en un año",
+      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Suez duplica sus ingresos en un año: 1.550 buques en noviembre (+33,6%). Según la Autoridad del Canal, en noviembre cruzaron Suez 1.550 buques, contra 1.160 un año antes, y el tonelaje neto subió 95%.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Irán, Israel, Líbano, Yemen"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [
+        "rutas marítimas y terrestres"
+      ],
+      "exposicion": [
+        "Exporta",
+        "Importa insumos"
+      ],
+      "url": "https://english.ahram.org.eg/News/585015.aspx"
+    },
+    {
+      "id": "2026-11-30-rusia-ucrania-india-compra-menos-crudo-ruso",
+      "fecha_dato": "2026-11-30",
+      "titulo": "Rusia – Ucrania: India compra menos crudo ruso",
+      "resumen": "Rusia – Ucrania, riesgo nivel 4 de 5 (Guerra abierta · negociación en curso). India compra menos crudo ruso: ~1,7 mb/d en noviembre. Kpler estimó para noviembre un promedio de 1,7 mb/d de crudo ruso hacia India, el menor desde febrero y casi 40% por debajo del récord de julio (2,8 mb/d).",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Rusia, Ucrania"
+      },
+      "rubros": [
+        "Energía"
+      ],
+      "subrubros": [
+        "petróleo"
+      ],
+      "exposicion": [
+        "Energía intensiva"
+      ],
+      "url": "https://newsukraine.rbc.ua/news/russia-offers-india-record-oil-discount-over-1796054408.html"
     },
     {
       "id": "2026-11-26-sahel-vehiculos-destruidos-por-el-bloqueo-del-jnim",
@@ -598,10 +794,10 @@
       "url": "https://www.military.africa/2026/11/logistics-war-fuel-ammunition-food-decide-africas-battles/"
     },
     {
-      "id": "2026-11-25-medio-oriente-gas-europeo-caro-con-depositos-bajos",
+      "id": "2026-11-25-medio-oriente-exportaciones-del-golfo-leve-baja-en-noviembre",
       "fecha_dato": "2026-11-25",
-      "titulo": "Medio Oriente: Gas europeo caro con depósitos bajos",
-      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Gas europeo caro con depósitos bajos: TTF ~€88/MWh. El gas europeo cerró en torno a €88/MWh el 25 de noviembre, después de tocar €96 el 23.",
+      "titulo": "Medio Oriente: Exportaciones del Golfo: leve baja en noviembre",
+      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Exportaciones del Golfo: leve baja en noviembre: 18,4 mb/d (83% de la preguerra). Según Vortexa, siete productores del Golfo exportaron 18,4 mb/d de crudo, condensado y derivados en los primeros 25 días de noviembre, contra 19,4 mb/d en octubre.",
       "tipo": "conflicto",
       "eje": "Política internacional",
       "alcance": {
@@ -614,12 +810,12 @@
         "Energía"
       ],
       "subrubros": [
-        "gas"
+        "petróleo"
       ],
       "exposicion": [
         "Energía intensiva"
       ],
-      "url": "https://tradingeconomics.com/commodity/eu-natural-gas/news/601857"
+      "url": "https://gcaptain.com/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high/"
     },
     {
       "id": "2026-11-24-rdc-nueva-suspension-de-exportacion-de-cobalto",
@@ -669,31 +865,6 @@
         "Importa insumos"
       ],
       "url": "https://www.deccanchronicle.com/nation/pakistan-extends-ban-on-indian-aircraft-using-its-airspace-till-dec-24-2005893"
-    },
-    {
-      "id": "2026-11-19-medio-oriente-contenedores-cuarta-baja-semanal-seguida",
-      "fecha_dato": "2026-11-19",
-      "titulo": "Medio Oriente: Contenedores: cuarta baja semanal seguida",
-      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Contenedores: cuarta baja semanal seguida: WCI US$ 4.176/FEU. El índice mundial de Drewry bajó 3% en la semana, a US$ 4.176 por contenedor de 40 pies, aunque sigue 126% por encima de un año atrás.",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "Irán, Israel, Líbano, Yemen"
-      },
-      "rubros": [
-        "Comercio y servicios"
-      ],
-      "subrubros": [
-        "fletes y seguros"
-      ],
-      "exposicion": [
-        "Exporta",
-        "Importa insumos"
-      ],
-      "url": "https://www.shipuniverse.com/?p=28340"
     },
     {
       "id": "2026-11-19-medio-oriente-ormuz-el-flujo-de-crudo-vuelve-a-caer",
@@ -767,30 +938,6 @@
         "Importa insumos"
       ],
       "url": "https://www.criticalthreats.org/briefs/congo-war-security-review"
-    },
-    {
-      "id": "2026-11-18-rusia-ucrania-drones-recortan-45-la-refinacion-afectada",
-      "fecha_dato": "2026-11-18",
-      "titulo": "Rusia – Ucrania: Drones recortan 45% la refinación afectada",
-      "resumen": "Rusia – Ucrania, riesgo nivel 4 de 5 (Guerra abierta · negociación en curso). Drones recortan 45% la refinación afectada: −45% de procesamiento. Según fuentes de la industria citadas por Reuters, desde fines de octubre los ataques ucranianos redujeron 45% el crudo procesado por las refinerías alcanzadas: 15 de las 35 grandes refinerías rusas están dañadas o paradas.",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "Rusia, Ucrania"
-      },
-      "rubros": [
-        "Energía"
-      ],
-      "subrubros": [
-        "petróleo"
-      ],
-      "exposicion": [
-        "Energía intensiva"
-      ],
-      "url": "https://www.timeslive.co.za/news/world/2026-11-18-ukraine-drone-strikes-wiped-out-45-of-russias-oil-refining-in-november/"
     },
     {
       "id": "2026-11-16-colombia-gasoducto-con-venezuela",
@@ -1237,55 +1384,6 @@
       "url": "https://www.aljazeera.com/news/2026/11/3/disruptions-of-black-sea-grain-exports-spike-global-prices"
     },
     {
-      "id": "2026-11-03-venezuela-exportaciones-estables-en-octubre",
-      "fecha_dato": "2026-11-03",
-      "titulo": "Venezuela: Exportaciones estables en octubre",
-      "resumen": "Venezuela, riesgo nivel 2 de 5 (Post-intervención · transición tutelada). Exportaciones estables en octubre: 1,08 M b/d. Fue 0,5% menos que en septiembre pero 21% más que un año antes.",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "Venezuela"
-      },
-      "rubros": [
-        "Energía"
-      ],
-      "subrubros": [
-        "petróleo"
-      ],
-      "exposicion": [
-        "Energía intensiva"
-      ],
-      "url": "https://boereport.com/2026/11/03/venezuelas-oil-exports-unchanged-amid-stagnant-output-high-freight-rates-data-shows/amp/"
-    },
-    {
-      "id": "2026-11-03-venezuela-fletes-caros-frenan-las-ventas",
-      "fecha_dato": "2026-11-03",
-      "titulo": "Venezuela: Fletes caros frenan las ventas",
-      "resumen": "Venezuela, riesgo nivel 2 de 5 (Post-intervención · transición tutelada). Fletes caros frenan las ventas: ~4 M barriles acumulados. La baja de los envíos a EE.UU. se explica por fletes altos, mantenimiento de refinerías y la resistencia de PDVSA a dar más descuentos;",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "Venezuela"
-      },
-      "rubros": [
-        "Comercio y servicios"
-      ],
-      "subrubros": [
-        "fletes y seguros"
-      ],
-      "exposicion": [
-        "Exporta",
-        "Importa insumos"
-      ],
-      "url": "https://www.oilmonster.com/article/venezuelas-oil-exports-unchanged-amid-stagnant-output-and-high-freight-rates/8757"
-    },
-    {
       "id": "2026-11-02-cuba-se-retira-otra-central-flotante-turca",
       "fecha_dato": "2026-11-02",
       "titulo": "Cuba: Se retira otra central flotante turca",
@@ -1333,55 +1431,6 @@
         "Importa insumos"
       ],
       "url": "https://www.irrawaddy.com/news/burma/china-reopens-trade-through-border-crossings-controlled-by-armed-groups.html"
-    },
-    {
-      "id": "2026-10-31-medio-oriente-exportaciones-del-golfo-26-bajo-la-preguerra",
-      "fecha_dato": "2026-10-31",
-      "titulo": "Medio Oriente: Exportaciones del Golfo, 26% bajo la preguerra",
-      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Exportaciones del Golfo, 26% bajo la preguerra: 18,4 mb/d (−26%). Según la AIE, en octubre los países del Golfo (sin Omán) exportaron 18,4 mb/d de crudo y derivados, 26% menos que antes de la guerra.",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "Irán, Israel, Líbano, Yemen"
-      },
-      "rubros": [
-        "Energía"
-      ],
-      "subrubros": [
-        "petróleo"
-      ],
-      "exposicion": [
-        "Energía intensiva"
-      ],
-      "url": "https://iea.org/reports/oil-market-report-november-2026"
-    },
-    {
-      "id": "2026-10-31-medio-oriente-suez-se-recupera-pero-sigue-34-abajo",
-      "fecha_dato": "2026-10-31",
-      "titulo": "Medio Oriente: Suez se recupera, pero sigue 34% abajo",
-      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Suez se recupera, pero sigue 34% abajo: 1.338 buques en octubre (−34%). En octubre cruzaron Suez 1.338 buques, 63% más que un año antes pero 34% menos que el promedio previo a la crisis de los hutíes (2.009 por mes en 2023).",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "Irán, Israel, Líbano, Yemen"
-      },
-      "rubros": [
-        "Comercio y servicios"
-      ],
-      "subrubros": [
-        "rutas marítimas y terrestres"
-      ],
-      "exposicion": [
-        "Exporta",
-        "Importa insumos"
-      ],
-      "url": "https://www.lloydslistintelligence.com/resources/blog/red-sea-brief---12-november-2026"
     },
     {
       "id": "2026-10-30-cuba-aeropuertos-sin-combustible-para-aviones",
