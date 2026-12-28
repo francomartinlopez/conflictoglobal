@@ -1,14 +1,14 @@
 {
   "web": "Conflicto Global",
   "version": "1.3",
-  "generado": "2026-12-27T05:43:38-03:00",
+  "generado": "2026-12-28T05:55:42-03:00",
   "indicadores": [
     {
       "id": "conflictos-monitoreados",
       "nombre": "Conflictos monitoreados",
       "valor": 16,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -36,7 +36,7 @@
           "valor": 16
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 16
         }
       ]
@@ -44,9 +44,14 @@
     {
       "id": "conflictos-activos",
       "nombre": "Conflictos activos (nivel 4 o 5 de 5)",
-      "valor": 11,
+      "valor": 12,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-27",
+      "variacion": {
+        "valor": 1,
+        "unidad": "conflictos",
+        "contra": "actualización del 2026-12-27"
+      },
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -74,8 +79,8 @@
           "valor": 11
         },
         {
-          "fecha": "2026-12-27",
-          "valor": 11
+          "fecha": "2026-12-28",
+          "valor": 12
         }
       ]
     },
@@ -84,7 +89,7 @@
       "nombre": "Conflictos en nivel máximo (5 de 5)",
       "valor": 2,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -112,7 +117,7 @@
           "valor": 2
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 2
         }
       ]
@@ -122,7 +127,7 @@
       "nombre": "Nivel de riesgo más alto · Medio Oriente (1 a 5)",
       "valor": 5,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -148,7 +153,7 @@
           "valor": 5
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 5
         }
       ],
@@ -164,7 +169,7 @@
       "nombre": "Conflictos monitoreados · Medio Oriente",
       "valor": 1,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -192,7 +197,7 @@
           "valor": 1
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 1
         }
       ],
@@ -208,7 +213,7 @@
       "nombre": "Nivel de riesgo más alto · Europa (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -234,7 +239,7 @@
           "valor": 4
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 4
         }
       ],
@@ -250,7 +255,7 @@
       "nombre": "Conflictos monitoreados · Europa",
       "valor": 1,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -278,7 +283,7 @@
           "valor": 1
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 1
         }
       ],
@@ -294,7 +299,7 @@
       "nombre": "Nivel de riesgo más alto · Asia (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -320,7 +325,7 @@
           "valor": 4
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 4
         }
       ],
@@ -336,7 +341,7 @@
       "nombre": "Conflictos monitoreados · Asia",
       "valor": 5,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -364,7 +369,7 @@
           "valor": 5
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 5
         }
       ],
@@ -380,7 +385,7 @@
       "nombre": "Nivel de riesgo más alto · América (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -406,7 +411,7 @@
           "valor": 4
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 4
         }
       ],
@@ -422,7 +427,7 @@
       "nombre": "Conflictos monitoreados · América",
       "valor": 5,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -450,7 +455,7 @@
           "valor": 5
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 5
         }
       ],
@@ -466,7 +471,7 @@
       "nombre": "Nivel de riesgo más alto · África (1 a 5)",
       "valor": 5,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -492,7 +497,7 @@
           "valor": 5
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 5
         }
       ],
@@ -508,7 +513,7 @@
       "nombre": "Conflictos monitoreados · África",
       "valor": 4,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-27",
+      "fecha_dato": "2026-12-28",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -536,7 +541,7 @@
           "valor": 4
         },
         {
-          "fecha": "2026-12-27",
+          "fecha": "2026-12-28",
           "valor": 4
         }
       ],
@@ -550,10 +555,35 @@
   ],
   "novedades": [
     {
-      "id": "2026-12-18-medio-oriente-brent-6-en-la-semana-por-los-ataques-a-petroleros",
-      "fecha_dato": "2026-12-18",
-      "titulo": "Medio Oriente: Brent: +6% en la semana por los ataques a petroleros",
-      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Brent: +6% en la semana por los ataques a petroleros: Brent US$ 90,02 (WTI US$ 80,69).",
+      "id": "2026-12-27-medio-oriente-ormuz-unos-35-cruces-por-dia-un-cuarto-de-lo-normal",
+      "fecha_dato": "2026-12-27",
+      "titulo": "Medio Oriente: Ormuz: unos 35 cruces por día, un cuarto de lo normal",
+      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Ormuz: unos 35 cruces por día, un cuarto de lo normal: 105 tránsitos del 24 al 26-dic (≈35/día; 138/día en 2025).",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Irán, Israel, Líbano, Yemen"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [
+        "rutas marítimas y terrestres"
+      ],
+      "exposicion": [
+        "Exporta",
+        "Importa insumos"
+      ],
+      "url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725"
+    },
+    {
+      "id": "2026-12-24-medio-oriente-brent-estable-en-nochebuena-cerca-de-us-91",
+      "fecha_dato": "2026-12-24",
+      "titulo": "Medio Oriente: Brent estable en Nochebuena, cerca de US$ 91",
+      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Brent estable en Nochebuena, cerca de US$ 91: Brent US$ 90,80 (WTI US$ 80,93). El 24 de diciembre el Brent cerró en US$ 90,80 (+0,17%) y el WTI en US$ 80,93 (−0,44%);",
       "tipo": "conflicto",
       "eje": "Política internacional",
       "alcance": {
@@ -571,7 +601,81 @@
       "exposicion": [
         "Energía intensiva"
       ],
-      "url": "https://timesbrasil.com.br/mundo/petroleo/petroleo-fecha-sem-direcao-definida-mas-brent-acumula-alta-de-6-na-semana-diante-de-tensoes-no-oriente-medio/"
+      "url": "https://www.nationthailand.com/news/world/40075037"
+    },
+    {
+      "id": "2026-12-24-medio-oriente-gas-europeo-sexta-baja-semanal-depositos-en-minimo-historico",
+      "fecha_dato": "2026-12-24",
+      "titulo": "Medio Oriente: Gas europeo: sexta baja semanal, depósitos en mínimo histórico",
+      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Gas europeo: sexta baja semanal, depósitos en mínimo histórico: TTF €66,56/MWh; depósitos 54,95%.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Irán, Israel, Líbano, Yemen"
+      },
+      "rubros": [
+        "Energía"
+      ],
+      "subrubros": [
+        "gas"
+      ],
+      "exposicion": [
+        "Energía intensiva"
+      ],
+      "url": "https://www.intellinews.com/european-gas-falls-for-a-sixth-week-as-us-lng-pours-in-intellinews-lambda/"
+    },
+    {
+      "id": "2026-12-23-mexico-el-ano-cierra-sin-acuerdo-para-bajar-los-aranceles-de-la-seccion-232",
+      "fecha_dato": "2026-12-23",
+      "titulo": "México: El año cierra sin acuerdo para bajar los aranceles de la Sección 232",
+      "resumen": "México, riesgo nivel 4 de 5 (Conflicto armado interno). El año cierra sin acuerdo para bajar los aranceles de la Sección 232: 50% acero, aluminio y cobre; 25% autos.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "México"
+      },
+      "rubros": [
+        "Industria"
+      ],
+      "subrubros": [
+        "siderurgia",
+        "automotriz"
+      ],
+      "exposicion": [
+        "Exporta",
+        "Importa insumos"
+      ],
+      "url": "https://politico.mx/2026/12/24/el-acuerdo-comercial-entre-mexico-y-estados-unidos-que-no-llega/"
+    },
+    {
+      "id": "2026-12-22-cuba-la-red-electrica-cubre-menos-de-la-mitad-de-la-demanda",
+      "fecha_dato": "2026-12-22",
+      "titulo": "Cuba: La red eléctrica cubre menos de la mitad de la demanda",
+      "resumen": "Cuba, riesgo nivel 4 de 5 (Ataque de EE.UU. · riesgo de escalada). La red eléctrica cubre menos de la mitad de la demanda: Déficit de ~1.460 MW (1.290 disponibles para 2.750).",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Cuba"
+      },
+      "rubros": [
+        "Energía"
+      ],
+      "subrubros": [
+        "electricidad"
+      ],
+      "exposicion": [
+        "Energía intensiva"
+      ],
+      "url": "https://www.directoriocubano.info/noticias/apagones-cuba-22-diciembre-2026-actualizacion-20261222/"
     },
     {
       "id": "2026-12-18-medio-oriente-seguro-de-guerra-en-ormuz-sube-a-7-del-casco",
@@ -597,6 +701,31 @@
         "Importa insumos"
       ],
       "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/"
+    },
+    {
+      "id": "2026-12-17-india-pakistan-espacios-aereos-cerrados-de-ambos-lados",
+      "fecha_dato": "2026-12-17",
+      "titulo": "India – Pakistán: Espacios aéreos cerrados de ambos lados",
+      "resumen": "India – Pakistán, riesgo nivel 3 de 5 (Latente · riesgo nuclear). Espacios aéreos cerrados de ambos lados: Veto hasta el 24-ene-2027. Pakistán volvió a extender por un mes, hasta el 24 de enero de 2027, el cierre de sus regiones de vuelo de Karachi y Lahore a todo avión indio o de aerolíneas indias, civil o militar.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "India, Pakistán"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [
+        "rutas marítimas y terrestres"
+      ],
+      "exposicion": [
+        "Exporta",
+        "Importa insumos"
+      ],
+      "url": "https://www.deccanchronicle.com/amp/nation/pakistan-extends-ban-on-indian-aircraft-using-its-airspace-until-january-24-2014840"
     },
     {
       "id": "2026-12-17-medio-oriente-contenedores-tercera-suba-semanal",
@@ -674,6 +803,31 @@
       "url": "https://www.interfax.com/newsroom/top-stories/120385/"
     },
     {
+      "id": "2026-12-15-medio-oriente-la-mayoria-de-los-buques-asia-europa-ya-vuelve-por-suez",
+      "fecha_dato": "2026-12-15",
+      "titulo": "Medio Oriente: La mayoría de los buques Asia-Europa ya vuelve por Suez",
+      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). La mayoría de los buques Asia-Europa ya vuelve por Suez: FBX Asia–N. Europa US$ 4.500; Asia–Mediterráneo US$ 7.300.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Irán, Israel, Líbano, Yemen"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [
+        "rutas marítimas y terrestres"
+      ],
+      "exposicion": [
+        "Exporta",
+        "Importa insumos"
+      ],
+      "url": "https://www.freightos.com/freight-resources/transpac-ocean-rates-rebounding-on-possible-frontloading-december-15-2026-update/"
+    },
+    {
       "id": "2026-12-15-medio-oriente-suez-duplica-sus-ingresos-en-la-primera-quincena-de-diciembre",
       "fecha_dato": "2026-12-15",
       "titulo": "Medio Oriente: Suez duplica sus ingresos en la primera quincena de diciembre",
@@ -697,6 +851,78 @@
         "Importa insumos"
       ],
       "url": "https://container-news.com/suez-canal-revenues-double-as-vessel-traffic-surges-in-first-half-of-december/"
+    },
+    {
+      "id": "2026-12-14-colombia-doble-voladura-en-arauca-19-atentados-a-oleoductos-en-2026",
+      "fecha_dato": "2026-12-14",
+      "titulo": "Colombia: Doble voladura en Arauca: 19 atentados a oleoductos en 2026",
+      "resumen": "Colombia, riesgo nivel 4 de 5 (Conflicto armado interno). Doble voladura en Arauca: 19 atentados a oleoductos en 2026: 19 atentados en 2026 (14 en Caño Limón-Coveñas). El 12 de diciembre atacaron a la vez el oleoducto Bicentenario, cerca de Fortul, y el Caño Limón-Coveñas, cerca de Arauquita, según Ecopetrol y su filial Cenit.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Colombia"
+      },
+      "rubros": [
+        "Energía"
+      ],
+      "subrubros": [
+        "petróleo"
+      ],
+      "exposicion": [
+        "Energía intensiva"
+      ],
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/14/two-colombian-pipelines-targeted-in-twin-attack-cenit-says"
+    },
+    {
+      "id": "2026-12-14-taiwan-aranceles-de-ee-uu-tope-de-15-sin-acumular-chips-todavia-sin-tasa-final",
+      "fecha_dato": "2026-12-14",
+      "titulo": "China – Taiwán y mares de Asia: Aranceles de EE.UU.: tope de 15% sin acumular; chips todavía sin tasa final",
+      "resumen": "China – Taiwán y mares de Asia, riesgo nivel 2 de 5 (Latente · coerción en zona gris). Aranceles de EE.UU.: tope de 15% sin acumular; chips todavía sin tasa final: 15% máximo; chips con cupo libre de arancel.",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Taiwán"
+      },
+      "rubros": [
+        "Industria"
+      ],
+      "subrubros": [
+        "semiconductores"
+      ],
+      "exposicion": [
+        "Exporta",
+        "Importa insumos"
+      ],
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869416"
+    },
+    {
+      "id": "2026-12-12-pakistan-afganistan-el-gobierno-reconoce-us-1-300-m-menos-de-exportaciones",
+      "fecha_dato": "2026-12-12",
+      "titulo": "Pakistán – Afganistán: El gobierno reconoce US$ 1.300 M menos de exportaciones",
+      "resumen": "Pakistán – Afganistán, riesgo nivel 4 de 5 (Guerra fronteriza abierta). El gobierno reconoce US$ 1.300 M menos de exportaciones: −US$ 1.300 M (oct-2025 a oct-2026).",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Pakistán, Afganistán"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [],
+      "exposicion": [
+        "Exporta",
+        "Importa insumos"
+      ],
+      "url": "https://www.brecorder.com/news/40453243"
     },
     {
       "id": "2026-12-11-medio-oriente-el-crudo-del-golfo-vuelve-casi-al-nivel-de-2025",
@@ -819,31 +1045,6 @@
       "url": "https://www.unitedagainstnucleariran.com/node/46648"
     },
     {
-      "id": "2026-12-08-medio-oriente-dos-tercios-de-la-capacidad-ya-volvio-a-suez",
-      "fecha_dato": "2026-12-08",
-      "titulo": "Medio Oriente: Dos tercios de la capacidad ya volvió a Suez",
-      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Dos tercios de la capacidad ya volvió a Suez: FBX Asia–N. Europa US$ 4.071 (+16%). Según Freightos, cerca de dos tercios de la capacidad de contenedores Asia-Europa ya volvió a pasar por el canal de Suez.",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "Irán, Israel, Líbano, Yemen"
-      },
-      "rubros": [
-        "Comercio y servicios"
-      ],
-      "subrubros": [
-        "rutas marítimas y terrestres"
-      ],
-      "exposicion": [
-        "Exporta",
-        "Importa insumos"
-      ],
-      "url": "https://www.ajot.com/news/freightos-weekly-update-asia-europe-ocean-rates-climbing-while-transpac-cools"
-    },
-    {
       "id": "2026-12-08-medio-oriente-qatar-acelera-el-gnl-pese-al-ataque-a-un-metanero",
       "fecha_dato": "2026-12-08",
       "titulo": "Medio Oriente: Qatar acelera el GNL pese al ataque a un metanero",
@@ -866,30 +1067,6 @@
         "Energía intensiva"
       ],
       "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/"
-    },
-    {
-      "id": "2026-12-07-medio-oriente-gas-europeo-bajo-75-depositos-al-61",
-      "fecha_dato": "2026-12-07",
-      "titulo": "Medio Oriente: Gas europeo bajo €75, depósitos al 61%",
-      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Gas europeo bajo €75, depósitos al 61%: TTF <€75/MWh; depósitos 60,9%. El 7 de diciembre el contrato de enero del TTF bajó de €75/MWh por primera vez en dos meses, según ICE, por pronósticos de un clima más templado y ventoso y la mayor llegada de GNL.",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "Irán, Israel, Líbano, Yemen"
-      },
-      "rubros": [
-        "Energía"
-      ],
-      "subrubros": [
-        "gas"
-      ],
-      "exposicion": [
-        "Energía intensiva"
-      ],
-      "url": "https://gmk.center/en/news/european-gas-prices-fall-below-e75-mwh-in-december/"
     },
     {
       "id": "2026-12-06-pakistan-afganistan-barrick-suspende-la-mina-reko-diq",
@@ -939,6 +1116,30 @@
         "Exporta"
       ],
       "url": "https://en.interfax.com.ua/news/economic/1247464.html"
+    },
+    {
+      "id": "2026-12-03-sahel-el-oro-industrial-de-mali-sigue-en-alza-pero-frena",
+      "fecha_dato": "2026-12-03",
+      "titulo": "Sahel central: El oro industrial de Malí sigue en alza, pero frena",
+      "resumen": "Sahel central, riesgo nivel 4 de 5 (Insurgencia en expansión). El oro industrial de Malí sigue en alza, pero frena: 33,8 t (ene–sep, +12,3%). Según el Ministerio de Minas, la producción industrial de oro llegó a 33,8 toneladas en los primeros nueve meses, 12,3% más que un año antes y algo por encima de lo previsto (33,3 t).",
+      "tipo": "conflicto",
+      "eje": "Política internacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Malí, Burkina Faso, Níger"
+      },
+      "rubros": [
+        "Minería"
+      ],
+      "subrubros": [
+        "oro"
+      ],
+      "exposicion": [
+        "Exporta"
+      ],
+      "url": "https://www.scrapmonster.com/news/gold/mali-gold-production-rises-12-2026-12-7/100651"
     },
     {
       "id": "2026-12-02-rusia-ucrania-la-produccion-rusa-de-nafta-cae-24",
@@ -1017,7 +1218,7 @@
       "id": "2026-11-30-cuba-aeropuertos-sin-combustible-para-aviones",
       "fecha_dato": "2026-11-30",
       "titulo": "Cuba: Aeropuertos sin combustible para aviones",
-      "resumen": "Cuba, riesgo nivel 2 de 5 (Latente · coerción económica). Aeropuertos sin combustible para aviones: Sin Jet A-1 hasta el 1-ene-2027. Cuba renovó el 30 de noviembre los avisos aeronáuticos (NOTAM) que declaran sin combustible de aviación a diez aeropuertos, entre ellos La Habana, Varadero, Holguín y Santiago, hasta el 1 de enero de 2027.",
+      "resumen": "Cuba, riesgo nivel 4 de 5 (Ataque de EE.UU. · riesgo de escalada). Aeropuertos sin combustible para aviones: Sin Jet A-1 hasta el 1-ene-2027. Cuba renovó el 30 de noviembre los avisos aeronáuticos (NOTAM) que declaran sin combustible de aviación a diez aeropuertos, entre ellos La Habana, Varadero, Holguín y Santiago, hasta el 1 de enero de 2027.",
       "tipo": "conflicto",
       "eje": "Política internacional",
       "alcance": {
@@ -1109,56 +1310,6 @@
         "Exporta"
       ],
       "url": "https://miningmx.com/2026-11-24-congo-to-reimpose-ban-on-cobalt-exports/"
-    },
-    {
-      "id": "2026-11-22-medio-oriente-ormuz-el-transito-sube-pero-lejos-de-lo-normal",
-      "fecha_dato": "2026-11-22",
-      "titulo": "Medio Oriente: Ormuz: el tránsito sube, pero lejos de lo normal",
-      "resumen": "Medio Oriente, riesgo nivel 5 de 5 (Guerra abierta). Ormuz: el tránsito sube, pero lejos de lo normal: 113 cruces por semana (16–22 nov). Según Lloyd's List Intelligence, en la semana del 16 al 22 de noviembre cruzaron Ormuz 113 buques sin vínculo con Irán (100 la semana anterior), 75 de ellos petroleros y gaseros.",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "Irán, Israel, Líbano, Yemen"
-      },
-      "rubros": [
-        "Comercio y servicios"
-      ],
-      "subrubros": [
-        "rutas marítimas y terrestres"
-      ],
-      "exposicion": [
-        "Exporta",
-        "Importa insumos"
-      ],
-      "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026"
-    },
-    {
-      "id": "2026-11-19-india-pakistan-espacios-aereos-cerrados-de-ambos-lados",
-      "fecha_dato": "2026-11-19",
-      "titulo": "India – Pakistán: Espacios aéreos cerrados de ambos lados",
-      "resumen": "India – Pakistán, riesgo nivel 3 de 5 (Latente · riesgo nuclear). Espacios aéreos cerrados de ambos lados: Veto hasta el 24-dic-2026. Pakistán volvió a extender por un mes, hasta el 24 de diciembre de 2026, el cierre de su espacio aéreo a todo avión indio, civil o militar.",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "India, Pakistán"
-      },
-      "rubros": [
-        "Comercio y servicios"
-      ],
-      "subrubros": [
-        "rutas marítimas y terrestres"
-      ],
-      "exposicion": [
-        "Exporta",
-        "Importa insumos"
-      ],
-      "url": "https://www.deccanchronicle.com/nation/pakistan-extends-ban-on-indian-aircraft-using-its-airspace-till-dec-24-2005893"
     },
     {
       "id": "2026-11-18-haiti-pandillas-bloquean-los-accesos-a-la-capital",
@@ -1304,32 +1455,6 @@
         "Energía intensiva"
       ],
       "url": "https://www.hklaw.com/-/media/files/insights/publications/2026/11/venezuela-update/11_en_hk.pdf"
-    },
-    {
-      "id": "2026-11-14-mexico-amenaza-de-duplicar-aranceles",
-      "fecha_dato": "2026-11-14",
-      "titulo": "México: Amenaza de duplicar aranceles",
-      "resumen": "México, riesgo nivel 4 de 5 (Conflicto armado interno). Amenaza de duplicar aranceles: x2 sobre acero, aluminio y vehículos. El 12 de noviembre Trump condicionó los aranceles a que México frene una caravana de más de 1.000 migrantes salida de Tapachula.",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "México"
-      },
-      "rubros": [
-        "Industria"
-      ],
-      "subrubros": [
-        "siderurgia",
-        "automotriz"
-      ],
-      "exposicion": [
-        "Exporta",
-        "Importa insumos"
-      ],
-      "url": "https://mexiconewsdaily.com/news/trump-tariff-sheinbaum-china-trip-mexico-week-in-review/"
     },
     {
       "id": "2026-11-13-taiwan-mas-de-100-buques-chinos-alrededor-de-la-isla",
@@ -1482,7 +1607,7 @@
       "id": "2026-11-06-cuba-ofac-sanciona-la-red-naviera-petrolera",
       "fecha_dato": "2026-11-06",
       "titulo": "Cuba: OFAC sanciona la red naviera petrolera",
-      "resumen": "Cuba, riesgo nivel 2 de 5 (Latente · coerción económica). OFAC sanciona la red naviera petrolera: 8 entidades, 2 personas y 5 tanqueros. El 5 de noviembre EE.UU. sancionó a ocho entidades y dos personas, entre ellas las navieras Petromarca, Internacional Marítima, Caroil y Tentacool, y declaró bloqueados cinco tanqueros que llevan crudo o derivados a Cuba.",
+      "resumen": "Cuba, riesgo nivel 4 de 5 (Ataque de EE.UU. · riesgo de escalada). OFAC sanciona la red naviera petrolera: 8 entidades, 2 personas y 5 tanqueros. El 5 de noviembre EE.UU. sancionó a ocho entidades y dos personas, entre ellas las navieras Petromarca, Internacional Marítima, Caroil y Tentacool, y declaró bloqueados cinco tanqueros que llevan crudo o derivados a Cuba.",
       "tipo": "conflicto",
       "eje": "Política internacional",
       "alcance": {
@@ -1533,7 +1658,7 @@
       "id": "2026-11-02-cuba-se-retira-otra-central-flotante-turca",
       "fecha_dato": "2026-11-02",
       "titulo": "Cuba: Se retira otra central flotante turca",
-      "resumen": "Cuba, riesgo nivel 2 de 5 (Latente · coerción económica). Se retira otra central flotante turca: −63 MW. La barcaza Erol Bey de Karpowership dejó La Habana el 2 de noviembre, según confirmó EFE, y queda sólo una de las ocho que llegaron a operar.",
+      "resumen": "Cuba, riesgo nivel 4 de 5 (Ataque de EE.UU. · riesgo de escalada). Se retira otra central flotante turca: −63 MW. La barcaza Erol Bey de Karpowership dejó La Habana el 2 de noviembre, según confirmó EFE, y queda sólo una de las ocho que llegaron a operar.",
       "tipo": "conflicto",
       "eje": "Política internacional",
       "alcance": {
@@ -1752,31 +1877,6 @@
         "Importa insumos"
       ],
       "url": "https://www.hklaw.com/-/media/files/insights/publications/2026/11/venezuela-update/11_en_hk.pdf"
-    },
-    {
-      "id": "2026-09-28-etiopia-dependencia-del-corredor-a-yibuti",
-      "fecha_dato": "2026-09-28",
-      "titulo": "Etiopía (Tigray): Dependencia del corredor a Yibuti",
-      "resumen": "Etiopía (Tigray), riesgo nivel 4 de 5 (Guerra civil reabierta). Dependencia del corredor a Yibuti: 96,7% de la carga. La ruta norte cruza Afar, donde avanzaron fuerzas tigriñas a fines de septiembre, y por ahí entra la mayor parte del combustible.",
-      "tipo": "conflicto",
-      "eje": "Política internacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "Etiopía"
-      },
-      "rubros": [
-        "Comercio y servicios"
-      ],
-      "subrubros": [
-        "rutas marítimas y terrestres"
-      ],
-      "exposicion": [
-        "Exporta",
-        "Importa insumos"
-      ],
-      "url": "https://english.ahram.org.eg/News/577700.aspx"
     }
   ],
   "agenda": [],

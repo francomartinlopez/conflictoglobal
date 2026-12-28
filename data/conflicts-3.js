@@ -525,7 +525,6 @@ window.CONFLICTS.push({
   }
  ]
 });
-window.ALERTS.push({"id": "haiti", "level": 4, "tag": "Escalada", "date": "2026-12-23", "title": "Haití: la ONU pide ayuda urgente para 340.000 personas tras la ofensiva contra las pandillas", "text": "El 23, la ONU dijo que unas 340.000 personas necesitan ayuda urgente tras tres semanas de ofensiva de la policía y las tropas salvadoreñas contra las pandillas, y la OCHA lanzó un plan de US$ 60 millones para 184.000 afectados en Carrefour. Más de 39.000 personas huyeron de los combates allí. La ONU ya había contado 297 muertos y 150 heridos entre el 2 y el 10 de diciembre en esa ofensiva, y el 15 murieron tres soldados salvadoreños.", "u": "https://www.ewn.co.za/2026/12/24/urgent-assistance-needed-for-340-000-people-in-haiti-un", "st": "AFP (vía EWN)"});
 
 /* Conflicto incorporado el 2026-11-03 por la actualización diaria: guerra en el norte de Etiopía */
 window.CONFLICTS.push({
