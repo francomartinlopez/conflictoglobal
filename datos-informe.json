@@ -1,14 +1,14 @@
 {
   "web": "Conflicto Global",
   "version": "1.3",
-  "generado": "2026-12-31T05:44:39-03:00",
+  "generado": "2027-01-01T05:41:58-03:00",
   "indicadores": [
     {
       "id": "conflictos-monitoreados",
       "nombre": "Conflictos monitoreados",
       "valor": 16,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -38,6 +38,10 @@
         {
           "fecha": "2026-12-31",
           "valor": 16
+        },
+        {
+          "fecha": "2027-01-01",
+          "valor": 16
         }
       ]
     },
@@ -46,7 +50,7 @@
       "nombre": "Conflictos activos (nivel 4 o 5 de 5)",
       "valor": 12,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -76,6 +80,10 @@
         {
           "fecha": "2026-12-31",
           "valor": 12
+        },
+        {
+          "fecha": "2027-01-01",
+          "valor": 12
         }
       ]
     },
@@ -84,7 +92,7 @@
       "nombre": "Conflictos en nivel máximo (5 de 5)",
       "valor": 2,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -114,6 +122,10 @@
         {
           "fecha": "2026-12-31",
           "valor": 2
+        },
+        {
+          "fecha": "2027-01-01",
+          "valor": 2
         }
       ]
     },
@@ -122,7 +134,7 @@
       "nombre": "Nivel de riesgo más alto · Medio Oriente (1 a 5)",
       "valor": 5,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -149,6 +161,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "valor": 5
+        },
+        {
+          "fecha": "2027-01-01",
           "valor": 5
         }
       ],
@@ -164,7 +180,7 @@
       "nombre": "Conflictos monitoreados · Medio Oriente",
       "valor": 1,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -193,6 +209,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "valor": 1
+        },
+        {
+          "fecha": "2027-01-01",
           "valor": 1
         }
       ],
@@ -208,7 +228,7 @@
       "nombre": "Nivel de riesgo más alto · Europa (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -235,6 +255,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "valor": 4
+        },
+        {
+          "fecha": "2027-01-01",
           "valor": 4
         }
       ],
@@ -250,7 +274,7 @@
       "nombre": "Conflictos monitoreados · Europa",
       "valor": 1,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -279,6 +303,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "valor": 1
+        },
+        {
+          "fecha": "2027-01-01",
           "valor": 1
         }
       ],
@@ -294,7 +322,7 @@
       "nombre": "Nivel de riesgo más alto · Asia (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -321,6 +349,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "valor": 4
+        },
+        {
+          "fecha": "2027-01-01",
           "valor": 4
         }
       ],
@@ -336,7 +368,7 @@
       "nombre": "Conflictos monitoreados · Asia",
       "valor": 5,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -365,6 +397,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "valor": 5
+        },
+        {
+          "fecha": "2027-01-01",
           "valor": 5
         }
       ],
@@ -380,7 +416,7 @@
       "nombre": "Nivel de riesgo más alto · América (1 a 5)",
       "valor": 4,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -408,6 +444,10 @@
         {
           "fecha": "2026-12-31",
           "valor": 4
+        },
+        {
+          "fecha": "2027-01-01",
+          "valor": 4
         }
       ],
       "grupo": {
@@ -422,7 +462,7 @@
       "nombre": "Conflictos monitoreados · América",
       "valor": 5,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -452,6 +492,10 @@
         {
           "fecha": "2026-12-31",
           "valor": 5
+        },
+        {
+          "fecha": "2027-01-01",
+          "valor": 5
         }
       ],
       "grupo": {
@@ -466,7 +510,7 @@
       "nombre": "Nivel de riesgo más alto · África (1 a 5)",
       "valor": 5,
       "unidad": "nivel (1 a 5)",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -494,6 +538,10 @@
         {
           "fecha": "2026-12-31",
           "valor": 5
+        },
+        {
+          "fecha": "2027-01-01",
+          "valor": 5
         }
       ],
       "grupo": {
@@ -508,7 +556,7 @@
       "nombre": "Conflictos monitoreados · África",
       "valor": 4,
       "unidad": "conflictos",
-      "fecha_dato": "2026-12-31",
+      "fecha_dato": "2027-01-01",
       "fuente_original": "Conflicto Global (Monitor de Conflictos), elaboración propia con agencias, ISW, ACLED y ONU",
       "eje": "Política internacional",
       "alcance": {
@@ -537,6 +585,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "valor": 4
+        },
+        {
+          "fecha": "2027-01-01",
           "valor": 4
         }
       ],
@@ -1286,7 +1338,7 @@
       "id": "2026-11-24-rdc-nueva-suspension-de-exportacion-de-cobalto",
       "fecha_dato": "2026-11-24",
       "titulo": "RD Congo – Ruanda: Nueva suspensión de exportación de cobalto",
-      "resumen": "RD Congo – Ruanda, riesgo nivel 4 de 5 (Conflicto armado · acuerdos sin cumplir). Nueva suspensión de exportación de cobalto: Desde el 30-11-2026. La ARECOMS suspende las exportaciones por tiempo indefinido, con revisión a los cuatro meses, por la caída del precio.",
+      "resumen": "RD Congo – Ruanda, riesgo nivel 4 de 5 (Conflicto armado · pausa humanitaria de un mes). Nueva suspensión de exportación de cobalto: Desde el 30-11-2026. La ARECOMS suspende las exportaciones por tiempo indefinido, con revisión a los cuatro meses, por la caída del precio.",
       "tipo": "conflicto",
       "eje": "Política internacional",
       "alcance": {
@@ -1335,7 +1387,7 @@
       "id": "2026-11-18-rdc-la-onu-sanciona-al-frn",
       "fecha_dato": "2026-11-18",
       "titulo": "RD Congo – Ruanda: La ONU sanciona al FRN",
-      "resumen": "RD Congo – Ruanda, riesgo nivel 4 de 5 (Conflicto armado · acuerdos sin cumplir). La ONU sanciona al FRN: 11-11-2026. El Consejo de Seguridad sumó a su lista de sanciones al FRN, sucesor del M23/AFC desde mediados de octubre, y el Reino Unido hizo lo mismo al día siguiente.",
+      "resumen": "RD Congo – Ruanda, riesgo nivel 4 de 5 (Conflicto armado · pausa humanitaria de un mes). La ONU sanciona al FRN: 11-11-2026. El Consejo de Seguridad sumó a su lista de sanciones al FRN, sucesor del M23/AFC desde mediados de octubre, y el Reino Unido hizo lo mismo al día siguiente.",
       "tipo": "conflicto",
       "eje": "Política internacional",
       "alcance": {
