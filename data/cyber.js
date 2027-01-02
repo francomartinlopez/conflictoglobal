@@ -4,7 +4,7 @@
    actor: { t: criminal | estatal | activista | desconocido, n: nombre o atribución, from: ["Country"] si una fuente atribuye el origen a un Estado }
    chain: texto si hubo efecto en cadena (un proveedor que arrastra a muchos clientes) · dq: 1 = fecha aproximada */
 window.CYBER = {
-  updated: "2027-01-01",
+  updated: "2027-01-02",
   sectors: [
     ["energia", "Energía", "#e0a93a"],
     ["agua", "Agua", "#4fb3d9"],

@@ -67,5 +67,5 @@ window.GLOBAL_RISK.winter = {
     {"d": "2026-12-27", "h": "Cortes de luz en Kiev y cinco regiones tras otro ataque ruso; más de 50.000 hogares a oscuras en Zaporiyia", "x": "El Ministerio de Energía informó cortes en Kiev y en Vínnytsia, Dnipropetrovsk, Zhytómyr, Zaporiyia y Jmelnytsky tras el ataque que empezó la tarde del 26; en Zaporiyia, el jefe de la administración militar regional habló de más de 50.000 hogares sin servicio.", "u": "https://www.intellinews.com/missile-war-monitor-russia-cuts-power-to-50000-zaporizhzhia-homes-in-a-raid-two-thirds-flown-by-jet-drones/", "st": "IntelliNews; Ukrinform"},
     {"d": "2026-12-26", "h": "La ola de frío más fuerte del invierno golpea Japón y Corea del Sur", "x": "En Seúl la mínima fue de −12,9 °C y la sensación térmica bajó a −20,8 °C; 220 de 235 zonas surcoreanas tenían avisos por frío. En Japón, JAL y ANA cancelaron 89 vuelos y se esperaban hasta 80 cm de nieve en un día en Kinki, según las agencias meteorológicas.", "u": "https://www.dimsumdaily.hk/strongest-cold-snap-hits-japan-s-korea-89-flights-cancelled-and-seoul-wind-chill-below-%E2%88%9220c/", "st": "Dimsum Daily"},
   ],
-  updated: "2027-01-01"
+  updated: "2027-01-02"
 };
